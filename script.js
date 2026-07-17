@@ -14,3 +14,10 @@ const keyMessage = document.getElementById("keyMessage");
 keyInput.addEventListener("keyup", function(event) {
     keyMessage.textContent = "Last key pressed: " + event.key;
 });
+const myForm = document.getElementById("myForm");
+const formMessage = document.getElementById("formMessage");
+
+myForm.addEventListener("submit", function(event) {
+    event.preventDefault();
+    formMessage.textContent = "Form submitted successfully";
+});
