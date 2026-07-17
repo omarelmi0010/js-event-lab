@@ -31,3 +31,11 @@ focusInput.addEventListener("focus", function() {
 focusInput.addEventListener("blur", function() {
     focusMessage.textContent = "Input lost focus";
 });
+const buttonContainer = document.getElementById("buttonContainer");
+const delegationMessage = document.getElementById("delegationMessage");
+
+buttonContainer.addEventListener("click", function(event) {
+    if (event.target.tagName === "BUTTON") {
+        delegationMessage.textContent = "You clicked: " + event.target.dataset.label;
+    }
+});
