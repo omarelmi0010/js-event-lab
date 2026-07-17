@@ -8,3 +8,9 @@ hoverBtn.addEventListener("mouseover", function() {
 hoverBtn.addEventListener("mouseout", function() {
     hoverMessage.textContent = "Mouse left the button";
 });
+const keyInput = document.getElementById("keyInput");
+const keyMessage = document.getElementById("keyMessage");
+
+keyInput.addEventListener("keyup", function(event) {
+    keyMessage.textContent = "Last key pressed: " + event.key;
+});
