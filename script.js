@@ -21,3 +21,13 @@ myForm.addEventListener("submit", function(event) {
     event.preventDefault();
     formMessage.textContent = "Form submitted successfully";
 });
+const focusInput = document.getElementById("focusInput");
+const focusMessage = document.getElementById("focusMessage");
+
+focusInput.addEventListener("focus", function() {
+    focusMessage.textContent = "Input is focused";
+});
+
+focusInput.addEventListener("blur", function() {
+    focusMessage.textContent = "Input lost focus";
+});
